@@ -1,0 +1,33 @@
+
+# Backend Framework
+fastapi
+uvicorn[standard]
+
+# Database and ORM
+sqlalchemy
+
+# Data Validation and Configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# Authentication and Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# AI and LLM Integration
+openai
+
+# RAG and Vector Database
+chromadb
+
+# Testing
+pytest
+httpx
+
+# Caching
+cachetools
+
+# Logging
+structlog
